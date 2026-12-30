@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+
+# Generated outputs
+output/
+figures/
+*.xlsx
+*.pdf
+*.png
+*.svg
+
+# Individual-level data (never committed)
+*.bed
+*.bim
+*.fam
+*.vcf
+*.vcf.gz
+*.grm
+*.grm.bin
+*.grm.id
+*.grm.gz
+*.hped
+*.alleles
+*.npy
+*.npz
+*.parquet
+*.pkl
+*.pickle
+*_individual_tables/
+restricted*/
+private*/
+id_vault*/
+
+# Local scratch
+tmp/
+cache/
+logs/
+*.log
